@@ -1,3 +1,19 @@
+# Gradle
+.gradle/
+build/
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Kotlin
+# (no specific ignores)
+
+# IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
 # Node.js
 node_modules/
 
