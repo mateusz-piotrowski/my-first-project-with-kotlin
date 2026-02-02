@@ -9,6 +9,10 @@ programming_language: Kotlin
 content:
   - My First Project with Kotlin
   - Topics
-additional_files: [ ]
+additional_files:
+  - name: settings.gradle
+    visible: true
+  - name: build.gradle
+    visible: true
 mode: Study
 yaml_version: 5

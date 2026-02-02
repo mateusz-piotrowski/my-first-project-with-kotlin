@@ -1,12 +1,13 @@
 type: remote_edu
-custom_name: Calculate net income
 files:
   - name: src/first_project/Main.kt
     visible: true
     learner_created: false
   - name: test/MyFirstProjectTest.java
-    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/501/stages/2943/implement#comment
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Mon, 02 Feb 2026 20:39:57 UTC"
+record: 3
